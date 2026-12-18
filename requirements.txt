@@ -1,0 +1,7 @@
+numpy==2.2.6
+pandas==2.3.3
+torch==2.11.0
+scikit-learn==1.7.2
+statsmodels==0.15.0
+pyarrow==25.0.0
+matplotlib==3.10.9

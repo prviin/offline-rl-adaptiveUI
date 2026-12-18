@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite the accompanying paper."
+title: "An Empirical Comparison of Workload and Task-aware Rewards for RL-based Adaptive Interfaces"
+type: software
+authors:
+  - family-names: Emami
+    given-names: Parvin
+  - family-names: Attygalle
+    given-names: Nuwan T.
+  - family-names: Duraisamy
+    given-names: Saravanakumar
+  - family-names: Vanderdonckt
+    given-names: Jean
+  - family-names: Leiva
+    given-names: Luis A.
+preferred-citation:
+  type: conference-paper
+  title: "An Empirical Comparison of Workload and Task-aware Rewards for RL-based Adaptive Interfaces"
+  authors:
+    - family-names: Emami
+      given-names: Parvin
+    - family-names: Attygalle
+      given-names: Nuwan T.
+    - family-names: Duraisamy
+      given-names: Saravanakumar
+    - family-names: Vanderdonckt
+      given-names: Jean
+    - family-names: Leiva
+      given-names: Luis A.
+  collection-title: "Companion Proceedings of the 32nd International Conference on Intelligent User Interfaces"
+  year: 2027
+  doi: 10.1145/3817121.3874928
