@@ -87,7 +87,7 @@ offline-rl-adaptiveUI/
 └── README.md
 ```
 
-`main.py` is the command-line entry point; `adaptive_ui/workflow.py` coordinates preparation, training, and evaluation. The package groups reusable code by its role in the analysis. Local inputs (`data/`) and generated results (`work/`) are excluded from Git.
+`main.py` is the command-line entry point, `adaptive_ui/workflow.py` coordinates preparation, training, and evaluation. 
 
 To inspect an individual module's options, use module execution, for example:
 
@@ -96,7 +96,6 @@ python -m adaptive_ui.modeling.train --help
 python -m adaptive_ui.evaluation.followup --help
 ```
 
-Completed runs record source paths and hashes. Keep runs created before this layout change with their original code; use a fresh output directory for the reorganized code.
 
 ## Citation
 
